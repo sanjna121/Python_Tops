@@ -2,19 +2,19 @@
 
 # tiffin_orders.py
 
-# total_tiffins = 0
+total_tiffins = 0
 
-# while True:
-#     name = input("Enter customer name: ")
+while True:
+    name = input("Enter customer name: ")
 
-#     if name == "stop":
-#         break
+    if name == "stop":
+        break
 
-#     tiffins = int(input("Enter number of tiffins: "))
+    tiffins = int(input("Enter number of tiffins: "))
 
-#     total_tiffins = total_tiffins + tiffins
+    total_tiffins = total_tiffins + tiffins
 
-# print("Total Tiffins:", total_tiffins)
+print("Total Tiffins:", total_tiffins)
 
 
 # task 2:
